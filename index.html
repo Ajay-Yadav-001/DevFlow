@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="DevFlow helps developers organise tasks, projects and workflows.">
+    <title>DevFlow | Developer productivity, simplified</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top" aria-label="Main navigation">
+      <div class="container py-2">
+        <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#home"><span class="brand-mark"><i class="bi bi-code-slash"></i></span>DevFlow</a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav mx-auto gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#workflow">Workflow</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          </ul>
+          <div class="d-flex align-items-lg-center gap-3 mt-3 mt-lg-0 pb-2 pb-lg-0">
+            <a class="nav-link px-0" href="#cta">Login</a>
+            <a class="btn btn-primary px-3" href="#cta">Get Started <i class="bi bi-arrow-right ms-1"></i></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero-section" id="home">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6 hero-copy">
+              <p class="eyebrow"><span></span> Developer productivity, simplified</p>
+              <h1>Ship Better Software,<br class="d-none d-xl-block"> Without the Chaos.</h1>
+              <p class="hero-text">DevFlow brings your projects, tasks and development workflow together in one focused workspace.</p>
+              <div class="d-flex flex-wrap gap-3">
+                <a class="btn btn-primary btn-lg px-4" href="#cta">Get Started <i class="bi bi-arrow-right ms-1"></i></a>
+                <a class="btn btn-outline-dark btn-lg px-4" href="#workflow">See How It Works</a>
+              </div>
+            </div>
+            <div class="col-lg-6 hero-preview">
+              <div class="dashboard-card shadow-sm">
+                <div class="dashboard-topbar"><div class="d-flex align-items-center gap-2"><span class="mini-logo"><i class="bi bi-code-slash"></i></span><span class="fw-semibold">DevFlow</span></div><i class="bi bi-bell"></i></div>
+                <div class="dashboard-body">
+                  <div class="dashboard-sidebar d-none d-sm-flex"><i class="bi bi-grid-1x2-fill active"></i><i class="bi bi-kanban"></i><i class="bi bi-check2-square"></i><i class="bi bi-gear"></i></div>
+                  <div class="dashboard-main">
+                    <div class="d-flex justify-content-between align-items-start mb-4"><div><p class="small text-secondary mb-1">Projects / Web Platform</p><h2>Website Redesign</h2></div><button class="mock-add" aria-label="Add task"><i class="bi bi-plus-lg"></i></button></div>
+                    <div class="progress-panel"><div class="d-flex justify-content-between small mb-2"><span class="fw-semibold">Project progress</span><span class="progress-number">72%</span></div><div class="progress" role="progressbar" aria-label="Sample project progress" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar" style="width:72%"></div></div></div>
+                    <div class="row g-3 mt-1"><div class="col-7"><p class="section-label">UP NEXT</p><div class="task-item"><span class="task-dot blue"></span><div><strong>Build component library</strong><small>Design system · Today</small></div><i class="bi bi-three-dots"></i></div><div class="task-item"><span class="task-dot amber"></span><div><strong>Review navigation flow</strong><small>Product · Tomorrow</small></div><i class="bi bi-three-dots"></i></div></div><div class="col-5"><p class="section-label">ACTIVITY</p><div class="activity-item"><span class="avatar violet">JS</span><p><b>Jordan</b> moved a task<small>12 min ago</small></p></div><div class="activity-item"><span class="avatar green">ML</span><p><b>Maya</b> left feedback<small>42 min ago</small></p></div></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="features">
+        <div class="container">
+          <div class="text-center section-heading mx-auto"><p class="eyebrow justify-content-center"><span></span> Everything in one place</p><h2>Built for the way developers work.</h2><p>Simple tools to keep the work moving, from the first idea to release day.</p></div>
+          <div class="row g-4 mt-2">
+            <div class="col-md-6 col-lg-3"><article class="feature-card h-100"><span class="feature-icon"><i class="bi bi-check2-square"></i></span><h3>Smart Task Management</h3><p>Keep every task clear, visible and ready for the next step.</p></article></div>
+            <div class="col-md-6 col-lg-3"><article class="feature-card h-100"><span class="feature-icon"><i class="bi bi-graph-up-arrow"></i></span><h3>Real-Time Progress</h3><p>See where projects stand without chasing updates.</p></article></div>
+            <div class="col-md-6 col-lg-3"><article class="feature-card h-100"><span class="feature-icon"><i class="bi bi-diagram-3"></i></span><h3>Developer Workflow</h3><p>Give your development process a calm, practical structure.</p></article></div>
+            <div class="col-md-6 col-lg-3"><article class="feature-card h-100"><span class="feature-icon"><i class="bi bi-people"></i></span><h3>Team Collaboration</h3><p>Keep everyone aligned around the work that matters.</p></article></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-section" id="about">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-5"><p class="eyebrow"><span></span> Clear at a glance</p><h2>One view for the work ahead.</h2><p class="lead text-secondary">Bring tasks, delivery status and team activity into a single calm project view.</p><ul class="list-unstyled product-points"><li><i class="bi bi-check-circle-fill"></i> Priorities stay visible</li><li><i class="bi bi-check-circle-fill"></i> Progress is easy to follow</li><li><i class="bi bi-check-circle-fill"></i> Updates live with the work</li></ul></div>
+            <div class="col-lg-7"><div class="large-preview shadow-sm"><div class="large-head"><div><p class="small text-secondary mb-1">Active project</p><h3>Website Redesign</h3></div><span class="status-badge">On track</span></div><div class="row g-3"><div class="col-md-7"><div class="preview-progress"><div class="d-flex justify-content-between"><span>Progress</span><strong>72%</strong></div><div class="progress mt-2"><div class="progress-bar" style="width:72%"></div></div></div><p class="section-label mt-4">TASKS</p><div class="preview-task"><span class="checkbox done"><i class="bi bi-check"></i></span><span>Map page structure</span><span class="badge-soft ms-auto">Completed</span></div><div class="preview-task"><span class="checkbox"></span><span>Create visual components</span><span class="badge-working ms-auto">In Progress</span></div><div class="preview-task"><span class="checkbox"></span><span>Prepare responsive layouts</span><span class="badge-soft ms-auto">To do</span></div></div><div class="col-md-5"><div class="task-summary"><p class="section-label">TASK SUMMARY</p><div><span class="summary-icon blue"><i class="bi bi-list-task"></i></span><strong>12 <small>Tasks</small></strong></div><div><span class="summary-icon amber"><i class="bi bi-arrow-repeat"></i></span><strong>4 <small>In Progress</small></strong></div><div><span class="summary-icon green"><i class="bi bi-check2"></i></span><strong>8 <small>Completed</small></strong></div></div></div></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="workflow">
+        <div class="container"><div class="text-center section-heading mx-auto"><p class="eyebrow justify-content-center"><span></span> A simple flow</p><h2>From idea to shipped.</h2><p>Stay focused on the next meaningful step.</p></div><div class="row g-4 mt-3"><div class="col-md-4"><div class="step-card"><span>01</span><h3>Plan</h3><p>Turn ideas into clear development tasks.</p></div></div><div class="col-md-4"><div class="step-card"><span>02</span><h3>Build</h3><p>Keep your development workflow organized.</p></div></div><div class="col-md-4"><div class="step-card"><span>03</span><h3>Ship</h3><p>Track progress and deliver confidently.</p></div></div></div></div>
+      </section>
+
+      <section class="cta-section" id="cta"><div class="container"><div class="cta-box text-center"><p class="eyebrow justify-content-center"><span></span> Start simply</p><h2>Ready to simplify your workflow?</h2><p>Bring your development workflow into one focused workspace.</p><a class="btn btn-light btn-lg px-4" href="#home">Start with DevFlow <i class="bi bi-arrow-right ms-1"></i></a></div></div></section>
+    </main>
+
+    <footer class="py-4 border-top"><div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3"><div class="text-center text-md-start"><a class="footer-brand" href="#home"><span class="brand-mark"><i class="bi bi-code-slash"></i></span>DevFlow</a><p class="mb-0 mt-2 text-secondary small">Build. Collaborate. Ship.</p></div><div class="d-flex gap-4"><a href="#features">Features</a><a href="#workflow">Workflow</a><a href="#about">About</a></div></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
